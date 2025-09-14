@@ -1,0 +1,194 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ============= GENERELT ============= */
+* {
+  box-sizing: border-box;
+}
+
+.cta-button {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #3087e3;
+  color: #ffffff;
+  font-size: 1.2rem;
+  font-family: "Times New Roman", Times, serif;
+  text-decoration: none;
+  border-radius: 25px;
+  transition: 0.3s ease;
+  margin-top: 20px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.cta-button:hover {
+  background-color: #bbb;
+  border-color: #888;
+}
+
+p {
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+footer {
+  background-color: #411d20;
+  color: #eba0a6;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #eba0a6;
+  padding: 0;
+}
+
+.wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.box {
+  margin-bottom: 20px;
+  padding: 10px;
+}
+
+/* Billeder */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.min-computer-billede {
+  max-width: 80%;
+  border: 5px solid #411d20;
+  display: block;
+}
+
+/* Overskrifter */
+h1,
+h2 {
+  margin-bottom: 10px;
+  margin-top: 20px;
+  font-family: "Playfair Display", serif;
+  color: rgb(164, 21, 21);
+}
+
+main h1 {
+  text-align: left;
+  margin-bottom: 2rem;
+}
+
+/* ============= MAIN ============= */
+main {
+  background-color: #eba0a6;
+  padding: 20px 0;
+  min-height: 80vh;
+  width: 100%;
+  box-sizing: border-box;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 20px;
+}
+
+.billede img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid #aaa;
+}
+
+.tekst h2 {
+  margin-top: 0;
+}
+
+.tekst p {
+  margin-bottom: 20px;
+}
+
+/* ============= DESKTOP LAYOUT ============= */
+@media (min-width: 800px) {
+  .container {
+    flex-direction: row;
+  }
+
+  .billede,
+  .tekst {
+    flex: 1;
+  }
+
+  .tekst {
+    padding-left: 20px;
+  }
+}
+
+/* ============= MENU ============= */
+
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 20px;
+  background-color: #411d20;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.logo {
+  margin-right: 18px;
+}
+
+.menu li {
+  margin: 0 20px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 10px 15px;
+  color: #eba0a6;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+}
+
+.menu a:hover {
+  color: rgb(164, 21, 21);
+}
